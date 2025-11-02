@@ -18,4 +18,4 @@
 > * Once Saved, the app should restart, try refresh then check  https://bookstore-api.azurewebsites.net/books
 > * If it does not deploy properly, check the logs, Overview -> Logs -> view Log stream and check the errors to debug.
 - Setup Environment variables
-> * Go to Settings -> Environment Variables, add 2 env variables , `DATABASE_URL` value should be the
+> * Go to Settings -> Environment Variables, add 2 env variables , `DATABASE_URL` value should be the '"postgresql://&lt;login name&gt;:&lt;password&gt;@&lt;azure-databse-endpoint&gt;:5432/&lt;dbname&gt;?schema=public"' and PORT value equal to 8080.
