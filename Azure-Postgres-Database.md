@@ -1,4 +1,4 @@
-# Create Azure Postgres Databaser
+# Create Azure Postgres Database
 - Go to Azure Portal
 - Create a resource (select Azure database for Postgres SQL)
 > * Select Azure subscription 1
