@@ -15,5 +15,7 @@
 > * Create a zip file `zip -r api.zip dist package.json node_modules prisma` where `-r` flag for recursively, `api-zip` is the name of zip file, dist is build location as well as other files
 > * Go to resource at Azure Portal
 > * At left hand side, Deployment -> Deployment Center , Source: Publish Files and select the zip file just created and press Save.
+- Setup Environment variables
+
 > * Once Saved, the app should restart, try refresh then check  https://bookstore-api.azurewebsites.net/books
 > * If it does not deploy properly, check the logs, Overview -> Logs -> view Log stream and check the errors to debug.
