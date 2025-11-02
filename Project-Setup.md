@@ -1,0 +1,6 @@
+# Create Node + Express + Prisma
+- Node is the runtime stack where JavaScript runs, Express is the server which enables you to set the endpoints (similar to flask or fast- API), Prisma is an interface to SQL where you can define the database structure in schema and can access the database through code without writing query's.
+- Install the necessary packages by running `npm install express cors dotenv @prisma/client`, cors for cors policy to allow communication over network and dotenv is for dealing with environment variables.
+- Packages required for development '-D' is for dev dependencies `npm install -D @types/express @types/cors @types/node`required type definition to import js packages in typescript file and `npm install -D prisma ts-node typescript nodemon`, nodemon is for watching file changes, ts-node to run typescript files without compiling it to JS.
+- Init prisma `npx prisma init --datasource-provider postgresql`
+- In `tsconfig.json` the root directory is where the package.json is located. Add includes for scripts, src and prisma config file.
